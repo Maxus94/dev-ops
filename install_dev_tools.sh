@@ -20,6 +20,7 @@ else
         sudo apt-get install docker-compose-plugin
 fi
 
+
 if command -v python3.9 >/dev/null; then
         echo "Python is installed"
 else
